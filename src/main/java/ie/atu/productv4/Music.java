@@ -1,6 +1,6 @@
 package ie.atu.productv4;
 
-public class Music {
+public class Music extends Product{
     private String Description;
     private String Label;
     private String code;

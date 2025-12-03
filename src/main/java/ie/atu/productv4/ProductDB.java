@@ -16,6 +16,7 @@ public class ProductDB {
         Software mySoftware = null;
         Music myMusic = null;
         TV myTV = null;
+
         if (productCode.equalsIgnoreCase("java")) {
             myBook = new Book();
             myBook.setCode(productCode);
@@ -65,12 +66,12 @@ public class ProductDB {
             myMusic.setArtist("XXXTENTACTION");
             myProduct = myMusic;
 
-        } else if(productCode.equalsIgnoreCase("xss")) {
+        } else if(productCode.equalsIgnoreCase("pan")) {
             myTV = new TV();
             myTV.setCode(productCode);
             myTV.setDescription("MySQL");
             myTV.setPrice(57.50);
-            myTV.getManufacturer();
+            myTV.setManufacturer("Panasonic");
             myTV.setScreensize("60'");
 
             myProduct = myTV;

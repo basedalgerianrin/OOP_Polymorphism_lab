@@ -1,6 +1,6 @@
 package ie.atu.productv4;
 
-public class TV {
+public class TV extends Product {
     private String Description;
     private String Manufacturer;
     private String code;
